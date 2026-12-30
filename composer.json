@@ -1,6 +1,5 @@
 {
     "name": "hypejunction/hypeinteractions",
-    "version": "5.0.0",
     "type": "elgg-plugin",
     "description": "Enhanced commenting and liking UX for Elgg \u2014 real-time comments, likes, and multi-level threads.",
     "homepage": "https://github.com/hypeJunction/Elgg3-hypeInteractions",
